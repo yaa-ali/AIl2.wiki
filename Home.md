@@ -1,2 +1,2 @@
 # Welcome to the AIl2 wiki!
-![Isfahan](https://en.wikivoyage.org/wiki/File:Si-o-se_Pol,_Isfahan,_Ir%C3%A1n,_2016-09-19,_DD_07-15_HDR_PAN.jpg)
+![Isfahan](https://upload.wikimedia.org/wikipedia/commons/6/64/Si-o-se_Pol%2C_Isfahan%2C_Ir%C3%A1n%2C_2016-09-19%2C_DD_07-15_HDR_PAN.jpg)
